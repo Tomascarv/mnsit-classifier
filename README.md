@@ -43,10 +43,10 @@ python mnist_classifier.py
 
   -Training time: ~2 min on CPU
 
-./images/training_curves.png
+[./images/training_curves.png](https://github.com/Tomascarv/mnsit-classifier/blob/main/training_curves.png)
 Accuracy and loss over 5 epochs
 
-./images/prediction_sample.png
+[./images/prediction_sample.png](https://github.com/Tomascarv/mnsit-classifier/blob/main/prediction_sample.png)
 10 random test images with predictions
 
 👤 Author
