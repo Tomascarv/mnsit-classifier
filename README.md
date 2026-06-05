@@ -26,7 +26,7 @@ I am a French high school student aiming for a Bachelor's degree in AI in China.
 ## 🚀 How to run
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/mnist-classifier.git
+git clone https://github.com/Tomascarv/mnist-classifier.git
 cd mnist-classifier
 
 # Install dependencies
