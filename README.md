@@ -2,6 +2,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange)](https://tensorflow.org)
+![Accuracy](https://img.shields.io/badge/accuracy-98%25-brightgreen.svg)
 
 ## 📌 Overview
 Simple neural network to recognize handwritten digits (0–9) using the MNIST dataset.  
@@ -10,7 +11,7 @@ Simple neural network to recognize handwritten digits (0–9) using the MNIST da
 > 使用MNIST数据集实现简单神经网络识别手写数字，测试准确率约98%。
 
 ## 🎯 Why this project?
-This is my first deep learning project, built as part of my application for a **Bachelor's degree in Artificial Intelligence in China**. It demonstrates:
+I am a French high school student aiming for a Bachelor's degree in AI in China. This project is part of my proactive preparation for prospective undergraduate studies. It demonstrates:
 - Basic deep learning workflow (loading data, training, evaluation)
 - Clean coding habits and documentation
 
@@ -42,13 +43,13 @@ python mnist_classifier.py
 
   -Training time: ~2 min on CPU
 
-https://images/training_curves.png
+./images/training_curves.png
 Accuracy and loss over 5 epochs
 
-https://images/predictions_sample.png
+./images/prediction_sample.png
 10 random test images with predictions
 
 👤 Author
 
 Tomas Carvalho Mendes – French high school student (11th year)
-Aiming for Bachelor in AI in China – CSC scholarship applicant
+Aiming for Bachelor in AI in China
