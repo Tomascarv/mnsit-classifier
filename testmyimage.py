@@ -15,9 +15,9 @@ img_array = img_array.reshape(1, 28, 28)  # add dimension batch
 # Predict
 prediction = model.predict(img_array)
 chiffre = np.argmax(prediction)
-print(f"🔢 Le modèle pense que c'est un : {chiffre}")
+print(f" Model think it is : {chiffre}")
 
 # Show image
 plt.imshow(img_array[0], cmap='gray')
-plt.title(f"Prédiction : {chiffre}")
+plt.title(f"Prediction : {chiffre}")
 plt.show()
