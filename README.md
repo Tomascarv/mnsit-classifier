@@ -33,3 +33,22 @@ pip install -r requirements.txt
 
 # Run training
 python mnist_classifier.py
+````
+📊 Results
+
+  -Test accuracy: 0.978
+
+  -Test loss: 0.072
+
+  -Training time: ~2 min on CPU
+
+https://images/training_curves.png
+Accuracy and loss over 5 epochs
+
+https://images/predictions_sample.png
+10 random test images with predictions
+
+👤 Author
+
+Tomas Carvalho Mendes – French high school student (11th year)
+Aiming for Bachelor in AI in China – CSC scholarship applicant
